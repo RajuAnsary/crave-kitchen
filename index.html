@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fine dining restaurant — reserve a table, browse the menu, and explore our gallery.">
+  <title>Crave Kitchen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header>
+    <nav class="navbar">
+      <a class="navbar__logo" href="#">Crave Kitchen</a>
+      <button class="navbar__toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-icon"></span>
+      </button>
+      <ul class="navbar__links" role="list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reserve">Reserve</a></li>
+        <li>
+          <button class="dark-mode-toggle" aria-label="Toggle dark mode">🌙</button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero__content">
+        <h1 class="hero__title">Fine Dining, Reimagined</h1>
+        <p class="hero__subtitle">Fresh ingredients, bold flavors, unforgettable evenings.</p>
+        <a href="#reserve" class="btn btn--primary">Reserve a Table</a>
+      </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section class="menu" id="menu">
+      <h2>Our Menu</h2>
+      <div class="menu__tabs" role="tablist">
+        <button class="tab tab--active" data-category="starters" role="tab" aria-selected="true">Starters</button>
+        <button class="tab" data-category="mains" role="tab" aria-selected="false">Mains</button>
+        <button class="tab" data-category="desserts" role="tab" aria-selected="false">Desserts</button>
+        <button class="tab" data-category="drinks" role="tab" aria-selected="false">Drinks</button>
+      </div>
+      <div class="menu__grid" id="menu-grid">
+
+        <!-- Starters -->
+        <article class="card" data-category="starters">
+          <img class="card__image" src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=600&q=80" alt="Bruschetta topped with diced tomatoes, basil, and olive oil on toasted bread">
+          <div class="card__body">
+            <h3 class="card__title">Bruschetta</h3>
+            <p class="card__description">Toasted sourdough topped with fresh tomatoes, garlic, and basil.</p>
+            <span class="card__price">$8</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="starters">
+          <img class="card__image" src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600&q=80" alt="Golden fried calamari rings served with lemon wedges and marinara sauce">
+          <div class="card__body">
+            <h3 class="card__title">Calamari Fritti</h3>
+            <p class="card__description">Lightly battered squid rings, fried golden and served with marinara.</p>
+            <span class="card__price">$12</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="starters">
+          <img class="card__image" src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600&q=80" alt="Bowl of creamy tomato bisque garnished with fresh cream and basil leaves">
+          <div class="card__body">
+            <h3 class="card__title">Tomato Bisque</h3>
+            <p class="card__description">Velvety roasted tomato soup with a swirl of cream and fresh herbs.</p>
+            <span class="card__price">$9</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="starters">
+          <img class="card__image" src="https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=600&q=80" alt="Charcuterie board with cured meats, cheeses, olives, and crackers">
+          <div class="card__body">
+            <h3 class="card__title">Charcuterie Board</h3>
+            <p class="card__description">Curated selection of cured meats, artisan cheeses, olives, and crackers.</p>
+            <span class="card__price">$18</span>
+          </div>
+        </article>
+
+        <!-- Mains -->
+        <article class="card" data-category="mains">
+          <img class="card__image" src="https://images.unsplash.com/photo-1558030006-450675393462?w=600&q=80" alt="Grilled ribeye steak with herb butter, roasted potatoes, and asparagus">
+          <div class="card__body">
+            <h3 class="card__title">Grilled Ribeye</h3>
+            <p class="card__description">12oz prime ribeye with herb butter, roasted potatoes, and seasonal vegetables.</p>
+            <span class="card__price">$42</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="mains">
+          <img class="card__image" src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=600&q=80" alt="Pan-seared salmon fillet on a bed of wilted spinach with lemon butter sauce">
+          <div class="card__body">
+            <h3 class="card__title">Pan-Seared Salmon</h3>
+            <p class="card__description">Atlantic salmon fillet with lemon butter sauce, capers, and wilted spinach.</p>
+            <span class="card__price">$34</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="mains">
+          <img class="card__image" src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80" alt="Plate of tagliatelle pasta with wild mushroom cream sauce and shaved parmesan">
+          <div class="card__body">
+            <h3 class="card__title">Wild Mushroom Tagliatelle</h3>
+            <p class="card__description">Fresh pasta with porcini and cremini mushrooms in a truffle cream sauce.</p>
+            <span class="card__price">$26</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="mains">
+          <img class="card__image" src="https://images.unsplash.com/photo-1598103442097-8b74394b95c3?w=600&q=80" alt="Roasted half chicken with golden skin, served with mashed potatoes and gravy">
+          <div class="card__body">
+            <h3 class="card__title">Roasted Half Chicken</h3>
+            <p class="card__description">Free-range chicken roasted with herbs, served with creamy mash and pan jus.</p>
+            <span class="card__price">$28</span>
+          </div>
+        </article>
+
+        <!-- Desserts -->
+        <article class="card" data-category="desserts">
+          <img class="card__image" src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=80" alt="Classic tiramisu in a glass with layers of mascarpone and espresso-soaked ladyfingers">
+          <div class="card__body">
+            <h3 class="card__title">Tiramisu</h3>
+            <p class="card__description">Classic Italian dessert with espresso-soaked ladyfingers and mascarpone cream.</p>
+            <span class="card__price">$11</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="desserts">
+          <img class="card__image" src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80" alt="Warm chocolate fondant with a molten center, served with vanilla ice cream">
+          <div class="card__body">
+            <h3 class="card__title">Chocolate Fondant</h3>
+            <p class="card__description">Warm dark chocolate cake with a molten center, served with vanilla bean ice cream.</p>
+            <span class="card__price">$13</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="desserts">
+          <img class="card__image" src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80" alt="Vanilla panna cotta topped with fresh berry compote in a small glass">
+          <div class="card__body">
+            <h3 class="card__title">Vanilla Panna Cotta</h3>
+            <p class="card__description">Silky vanilla cream set with fresh berry compote and mint.</p>
+            <span class="card__price">$10</span>
+          </div>
+        </article>
+
+        <!-- Drinks -->
+        <article class="card" data-category="drinks">
+          <img class="card__image" src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80" alt="Glass of red wine with a deep ruby color, served on a white tablecloth">
+          <div class="card__body">
+            <h3 class="card__title">House Red Wine</h3>
+            <p class="card__description">A smooth, full-bodied Merlot with notes of dark cherry and oak.</p>
+            <span class="card__price">$12</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="drinks">
+          <img class="card__image" src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=600&q=80" alt="Signature cocktail in a coupe glass with a citrus garnish and ice">
+          <div class="card__body">
+            <h3 class="card__title">Signature Cocktail</h3>
+            <p class="card__description">Our bartender's seasonal creation — ask your server for today's special.</p>
+            <span class="card__price">$15</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="drinks">
+          <img class="card__image" src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&q=80" alt="Double espresso in a small white ceramic cup on a saucer with a sugar cube">
+          <div class="card__body">
+            <h3 class="card__title">Double Espresso</h3>
+            <p class="card__description">Rich, aromatic double shot from our single-origin Colombian beans.</p>
+            <span class="card__price">$5</span>
+          </div>
+        </article>
+
+        <article class="card" data-category="drinks">
+          <img class="card__image" src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&q=80" alt="Refreshing mocktail with cucumber, mint, and lime in a tall glass with ice">
+          <div class="card__body">
+            <h3 class="card__title">Garden Mocktail</h3>
+            <p class="card__description">Cucumber, mint, lime, and elderflower — refreshing and alcohol-free.</p>
+            <span class="card__price">$8</span>
+          </div>
+        </article>
+
+      </div><!-- /.menu__grid -->
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery" id="gallery">
+      <h2>Our Space</h2>
+      <div class="gallery__grid">
+
+        <figure class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Restaurant interior with warm Edison bulb lighting and exposed brick walls">
+        </figure>
+
+        <figure class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Elegantly set dining table with white linen, candles, and fresh flowers">
+        </figure>
+
+        <figure class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80" alt="Open kitchen with chefs preparing dishes at a stainless steel counter">
+        </figure>
+
+        <figure class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&q=80" alt="Polished wooden bar with backlit shelves of spirits and a bartender mixing drinks">
+        </figure>
+
+        <figure class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80" alt="Outdoor terrace with string lights, potted plants, and guests dining al fresco">
+        </figure>
+
+        <figure class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80" alt="Close-up of a beautifully plated dish with colorful garnishes on a white plate">
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- RESERVATION SECTION -->
+    <section class="reservation" id="reserve">
+      <h2>Reserve a Table</h2>
+      <form class="reservation__form" id="reservation-form" novalidate>
+
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" placeholder="Jane Smith">
+          <span class="form-error" id="name-error" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required autocomplete="email" placeholder="jane@example.com">
+          <span class="form-error" id="email-error" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="+1 (555) 000-0000">
+          <span class="form-error" id="phone-error" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="date">Preferred Date</label>
+          <input type="date" id="date" name="date" required>
+          <span class="form-error" id="date-error" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="time">Preferred Time</label>
+          <input type="time" id="time" name="time" required>
+          <span class="form-error" id="time-error" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="guests">Number of Guests</label>
+          <input type="number" id="guests" name="guests" required min="1" max="20" placeholder="2">
+          <span class="form-error" id="guests-error" role="alert"></span>
+        </div>
+
+        <button type="submit" class="btn btn--primary">Book Table</button>
+
+        <div class="form-success" id="form-success" hidden>
+          Your reservation has been received. We'll confirm shortly!
+        </div>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <h3>Crave Kitchen</h3>
+        <p>123 Main Street, City, State 10001</p>
+        <p>+1 (555) 000-0000</p>
+      </div>
+      <div class="footer__hours">
+        <h4>Opening Hours</h4>
+        <p>Mon–Fri: 11am – 10pm</p>
+        <p>Sat–Sun: 10am – 11pm</p>
+      </div>
+      <div class="footer__social">
+        <h4>Follow Us</h4>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+      </div>
+    </div>
+    <p class="footer__copyright">© 2025 Crave Kitchen. All rights reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
